@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ჩემი საყვარელი ფილმები</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🎬 my favourite films</h1>
+
+    <form id="movie-form">
+      <input type="text" id="title" placeholder="Godfather" required />
+      <input type="number" id="year" placeholder="1974" required />
+      <button type="submit">addition</button>
+    </form>
+
+    <form id="movie-form">
+      <input type="text" id="title" placeholder="Heat" required />
+      <input type="number" id="year" placeholder="1995" required />
+      <button type="submit">addition</button>
+    </form>
+
+    <form id="movie-form">
+      <input type="text" id="title" placeholder="The Irishman" required />
+      <input type="number" id="year" placeholder="2019" required />
+      <button type="submit">addition</button>
+    </form>
+
+    <button id="clear-btn">delete all</button>
+
+    <ul id="movie-list"></ul>
+
+    <script src="storage.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
